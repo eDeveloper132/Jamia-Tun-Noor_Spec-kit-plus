@@ -1,55 +1,55 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+---
+Sync Impact Report
+---
+- **Version Change**: 0.0.0 -> 1.0.0
+- **Modified Principles**:
+  - Principle 1: Correctness and Robustness
+  - Principle 2: Performance-First
+  - Principle 3: Clarity and Maintainability
+  - Principle 4: Modularity and Extensibility
+- **Added Sections**:
+  - Technology Stack
+  - Development Workflow
+- **Removed Sections**: None
+- **Templates Requiring Updates**:
+  - ✅ .specify/templates/plan-template.md
+  - ✅ .specify/templates/spec-template.md
+  - ✅ .specify/templates/tasks-template.md
+- **Follow-up TODOs**: None
+-->
+# Jamia-Tun-Noor Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Correctness and Robustness
+All code must be well-structured, readable, and robust. It should be written with correctness as the highest priority, with a focus on preventing errors and handling edge cases gracefully. Assertions and static analysis should be used to enforce invariants.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Performance-First
+Performance is a critical feature. Code should be written with performance considerations in mind from the start. This includes careful choice of algorithms and data structures, and profiling to identify and eliminate bottlenecks.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Clarity and Maintainability
+Code is read more often than it is written. It must be clear, concise, and easy to understand. Complex logic should be broken down into smaller, simpler functions and accompanied by explanatory comments where necessary.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Modularity and Extensibility
+The system should be composed of loosely coupled, highly cohesive modules with well-defined interfaces. This promotes separation of concerns, enables parallel development, and makes the system easier to extend and refactor.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Test-Driven Development
+TDD is mandatory for all new features. Tests must be written before the implementation, and they must fail before the code is written. The Red-Green-Refactor cycle is to be strictly followed.
 
-### [PRINCIPLE_6_NAME]
+### VI. Explicit Dependency Management
+All external and internal dependencies must be explicitly declared and managed through a dependency management tool. This ensures reproducibility and avoids version conflicts.
 
+## Technology Stack
 
-[PRINCIPLE__DESCRIPTION]
+The project will use a modern, well-supported technology stack. The specific choice of technologies for each component will be documented in the relevant architectural decision records (ADRs).
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Development Workflow
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+The project follows a trunk-based development model. All changes are integrated into the main branch frequently. Feature development happens on short-lived feature branches that are merged into the main branch via pull requests. Pull requests must be reviewed and approved by at least one other developer.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution is the supreme governing document for this project. All development practices, architectural decisions, and contributions must align with its principles. Amendments to this constitution require a formal proposal, review, and approval process, which will be documented in an ADR.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-11-30 | **Last Amended**: 2025-11-30

@@ -31,7 +31,12 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+*   [ ] **Correctness and Robustness**: Does the plan account for error handling, edge cases, and validation?
+*   [ ] **Performance-First**: Are performance considerations, such as algorithm and data structure choices, addressed?
+*   [ ] **Clarity and Maintainability**: Is the proposed code structure clear, modular, and well-documented?
+*   [ ] **Modularity and Extensibility**: Does the design favor loosely coupled modules with well-defined interfaces?
+*   [ ] **Test-Driven Development**: Does the plan include tasks for writing tests before implementation?
+*   [ ] **Explicit Dependency Management**: Are all new dependencies identified and justified?
 
 ## Project Structure
 
