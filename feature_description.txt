@@ -1,0 +1,1 @@
+create a nextjs with mongodb that have 3 different roles: student, teacher, admin. Setup it using university terminologies. Make a best university setup for Jamia.
