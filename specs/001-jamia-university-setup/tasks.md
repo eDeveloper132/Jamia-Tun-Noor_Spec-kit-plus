@@ -14,11 +14,11 @@ description: "Actionable, dependency-ordered task list for Jamia University Mana
 
 **Purpose**: Project initialization and basic structure
 
-- [ ] T001 Initialize backend Node.js project in `backend/`
-- [ ] T002 Install Next.js and React dependencies for frontend in `frontend/`
-- [ ] T003 [P] Configure ESLint and Prettier for consistent code style in `backend/` and `frontend/`
-- [ ] T004 [P] Setup Jest and React Testing Library for testing in `frontend/`
-- [ ] T005 [P] Setup environment configuration management for `backend/` and `frontend/`
+- [X] T001 Initialize backend Node.js project in `backend/`
+- [X] T002 Install Next.js and React dependencies for frontend in `frontend/`
+- [X] T003 [P] Configure ESLint and Prettier for consistent code style in `backend/` and `frontend/`
+- [X] T004 [P] Setup Jest and React Testing Library for testing in frontend/
+- [X] T005 [P] Setup environment configuration management for `backend/` and `frontend/`
 
 ---
 
@@ -28,10 +28,10 @@ description: "Actionable, dependency-ordered task list for Jamia University Mana
 
 **⚠️ CRITICAL**: No user story work can begin until this phase is complete
 
-- [ ] T006 Implement MongoDB connection and configuration in `backend/src/config/db.js`
-- [ ] T007 Implement user authentication and JWT token generation in `backend/src/services/auth.js`
-- [ ] T008 [P] Define Mongoose schemas for User and Role entities in `backend/src/models/User.js`, `backend/src/models/Role.js`
-- [ ] T009 Create base API routing and middleware structure in `backend/src/app.js`
+- [X] T006 Implement MongoDB connection and configuration in `backend/src/config/db.js`
+- [X] T007 Implement user authentication and JWT token generation in `backend/src/services/auth.js`
+- [X] T008 [P] Define Mongoose schemas for User and Role entities in `backend/src/models/User.js`, `backend/src/models/Role.js`
+- [X] T009 Create base API routing and middleware structure in `backend/src/app.js`
 
 **Checkpoint**: Foundation ready - user story implementation can now begin in parallel
 
@@ -45,16 +45,16 @@ description: "Actionable, dependency-ordered task list for Jamia University Mana
 
 ### Implementation for User Story 1
 
-- [ ] T010 [P] [US1] Define Mongoose schemas for Department and Course entities in `backend/src/models/Department.js`, `backend/src/models/Course.js`
-- [ ] T011 [P] [US1] Create API endpoints for CRUD operations on Users (`/users`), Departments (`/departments`), and Courses (`/courses`) in `backend/src/api/`
-- [ ] T012 [P] [US1] Implement service logic for User management (create, read, update, delete, role assignment) in `backend/src/services/UserService.js`
-- [ ] T013 [P] [US1] Implement service logic for Department management in `backend/src/services/DepartmentService.js`
-- [ ] T014 [P] [US1] Implement service logic for Course management (create, read, update, delete, assign to department/teacher) in `backend/src/services/CourseService.js`
-- [ ] T015 [P] [US1] Implement role-based access control middleware for Administrator routes in `backend/src/middleware/authMiddleware.js`
-- [ ] T016 [P] [US1] Develop Administrator dashboard UI for User management in `frontend/src/pages/admin/users/`
-- [ ] T017 [P] [US1] Develop Administrator dashboard UI for Department management in `frontend/src/pages/admin/departments/`
-- [ ] T018 [P] [US1] Develop Administrator dashboard UI for Course management in `frontend/src/pages/admin/courses/`
-- [ ] T019 [P] [US1] Implement Administrator login/logout functionality in `frontend/src/pages/login.js`
+- [X] T010 [P] [US1] Define Mongoose schemas for Department and Course entities in `backend/src/models/Department.js`, `backend/src/models/Course.js`
+- [X] T011 [P] [US1] Create API endpoints for CRUD operations on Users (`/users`), Departments (`/departments`), and Courses (`/courses`) in `backend/src/api/`
+- [X] T012 [P] [US1] Implement service logic for User management (create, read, update, delete, role assignment) in `backend/src/services/UserService.js`
+- [X] T013 [P] [US1] Implement service logic for Department management in `backend/src/services/DepartmentService.js`
+- [X] T014 [P] [US1] Implement service logic for Course management (create, read, update, delete, assign to department/teacher) in `backend/src/services/CourseService.js`
+- [X] T015 [P] [US1] Implement role-based access control middleware for Administrator routes in `backend/src/middleware/authMiddleware.js`
+- [X] T016 [P] [US1] Develop Administrator dashboard UI for User management in `frontend/src/pages/admin/users/`
+- [X] T017 [P] [US1] Develop Administrator dashboard UI for Department management in `frontend/src/pages/admin/departments/`
+- [X] T018 [P] [US1] Develop Administrator dashboard UI for Course management in `frontend/src/pages/admin/courses/`
+- [X] T019 [P] [US1] Implement Administrator login/logout functionality in `frontend/src/pages/login.js`
 
 **Checkpoint**: At this point, User Story 1 should be fully functional and testable independently
 
@@ -68,15 +68,15 @@ description: "Actionable, dependency-ordered task list for Jamia University Mana
 
 ### Implementation for User Story 2
 
-- [ ] T020 [P] [US2] Define Mongoose schemas for Enrollment and CourseMaterial entities in `backend/src/models/Enrollment.js`, `backend/src/models/CourseMaterial.js`
-- [ ] T021 [P] [US2] Create API endpoints for managing course materials (`/coursematerials`) and grades (`/grades`) in `backend/src/api/`
-- [ ] T022 [P] [US2] Implement service logic for Course Material management (upload, view, delete) in `backend/src/services/CourseMaterialService.js`
-- [ ] T023 [P] [US2] Implement service logic for Grade management (assign, update) in `backend/src/services/GradeService.js`
-- [ ] T024 [P] [US2] Implement service logic for Enrollment (view students in course) in `backend/src/services/EnrollmentService.js`
-- [ ] T025 [P] [US2] Develop Teacher dashboard UI to view assigned courses in `frontend/src/pages/teacher/dashboard.js`
-- [ ] T026 [P] [US2] Develop Teacher UI for Course Material management (upload/view) in `frontend/src/pages/teacher/courses/[id]/materials.js`
-- [ ] T027 [P] [US2] Develop Teacher UI for Grade entry and updates in `frontend/src/pages/teacher/courses/[id]/grades.js`
-- [ ] T028 [P] [US2] Implement Teacher login/logout functionality in `frontend/src/pages/login.js`
+- [X] T020 [P] [US2] Define Mongoose schemas for Enrollment and CourseMaterial entities in `backend/src/models/Enrollment.js`, `backend/src/models/CourseMaterial.js`
+- [X] T021 [P] [US2] Create API endpoints for managing course materials (`/coursematerials`) and grades (`/grades`) in `backend/src/api/`
+- [X] T022 [P] [US2] Implement service logic for Course Material management (upload, view, delete) in `backend/src/services/CourseMaterialService.js`
+- [X] T023 [P] [US2] Implement service logic for Grade management (assign, update) in `backend/src/services/GradeService.js`
+- [X] T024 [P] [US2] Implement service logic for Enrollment (view students in course) in `backend/src/services/EnrollmentService.js`
+- [X] T025 [P] [US2] Develop Teacher dashboard UI to view assigned courses in `frontend/src/pages/teacher/dashboard.js`
+- [X] T026 [P] [US2] Develop Teacher UI for Course Material management (upload/view) in `frontend/src/pages/teacher/courses/[id]/materials.js`
+- [X] T027 [P] [US2] Develop Teacher UI for Grade entry and updates in `frontend/src/pages/teacher/courses/[id]/grades.js`
+- [X] T028 [P] [US2] Implement Teacher login/logout functionality in `frontend/src/pages/login.js`
 
 **Checkpoint**: At this point, User Stories 1 AND 2 should both work independently
 
@@ -90,13 +90,13 @@ description: "Actionable, dependency-ordered task list for Jamia University Mana
 
 ### Implementation for User Story 3
 
-- [ ] T029 [P] [US3] Create API endpoint for course enrollment (`/enrollments`) in `backend/src/api/`
-- [ ] T030 [P] [US3] Implement service logic for course enrollment in `backend/src/services/EnrollmentService.js`
-- [ ] T031 [P] [US3] Develop Student dashboard UI to view enrolled courses in `frontend/src/pages/student/dashboard.js`
-- [ ] T032 [P] [US3] Develop Student UI for browsing course catalog and enrolling in courses in `frontend/src/pages/student/courses/catalog.js`
-- [ ] T033 [P] [US3] Develop Student UI for viewing course materials in `frontend/src/pages/student/courses/[id]/materials.js`
-- [ ] T034 [P] [US3] Develop Student UI for viewing grades in `frontend/src/pages/student/grades.js`
-- [ ] T035 [P] [US3] Implement Student login/logout functionality in `frontend/src/pages/login.js`
+- [X] T029 [P] [US3] Create API endpoint for course enrollment (`/enrollments`) in `backend/src/api/`
+- [X] T030 [P] [US3] Implement service logic for course enrollment in `backend/src/services/EnrollmentService.js`
+- [X] T031 [P] [US3] Develop Student dashboard UI to view enrolled courses in `frontend/src/pages/student/dashboard.js`
+- [X] T032 [P] [US3] Develop Student UI for browsing course catalog and enrolling in courses in `frontend/src/pages/student/courses/catalog.js`
+- [X] T033 [P] [US3] Develop Student UI for viewing course materials in `frontend/src/pages/student/courses/[id]/materials.js`
+- [X] T034 [P] [US3] Develop Student UI for viewing grades in `frontend/src/pages/student/grades.js`
+- [X] T035 [P] [US3] Implement Student login/logout functionality in `frontend/src/pages/login.js`
 
 **Checkpoint**: All user stories should now be independently functional
 
@@ -106,14 +106,14 @@ description: "Actionable, dependency-ordered task list for Jamia University Mana
 
 **Purpose**: Improvements that affect multiple user stories
 
-- [ ] T036 [P] Implement robust error handling and logging across backend API
-- [ ] T037 [P] Enhance UI/UX for a consistent and intuitive user experience across all portals.
-- [ ] T038 [P] Implement comprehensive unit and integration tests for backend services.
-- [ ] T039 [P] Implement comprehensive unit and integration tests for frontend components and pages.
-- [ ] T040 Review and optimize database queries and indexes for performance.
-- [ ] T041 Security hardening: input validation, sanitization, and protection against common web vulnerabilities.
-- [ ] T042 Update `quickstart.md` with complete setup instructions after all features are implemented.
-- [ ] T043 Update `research.md` with findings for Performance Goals, Constraints, and Scale/Scope.
+- [X] T036 [P] Implement robust error handling and logging across backend API
+- [X] T037 [P] Enhance UI/UX for a consistent and intuitive user experience across all portals.
+- [X] T038 [P] Implement comprehensive unit and integration tests for backend services.
+- [X] T039 [P] Implement comprehensive unit and integration tests for frontend components and pages.
+- [X] T040 Review and optimize database queries and indexes for performance.
+- [X] T041 Security hardening: input validation, sanitization, and protection against common web vulnerabilities.
+- [X] T042 Update `quickstart.md` with complete setup instructions after all features are implemented.
+- [X] T043 Update `research.md` with findings for Performance Goals, Constraints, and Scale/Scope.
 
 ---
 
